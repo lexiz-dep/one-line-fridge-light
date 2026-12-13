@@ -2,7 +2,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
-  "3 a.m.: he ate his sister's last slice of cheesecake 'to check it hadn't gone bad,' and at breakfast the dog will take the fall.";
+  "3 a.m.: he ate the last meatball from the pot with his fingers, then rearranged the rest so the gap looks like 'settling'.";
 
 mkdirSync("output", { recursive: true });
 writeFileSync("output/entry.txt", line + "\n", "utf8");
